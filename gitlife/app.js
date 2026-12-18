@@ -99,7 +99,7 @@ function preview(s){return '<details><summary>查看示例上下文（最近 6 �
 function generate(x,p){
  let info=context()+'\n'+(x?x.name+' '+x.body:'')+'\n每周可用 '+r.budget+' 小时'
  form('Generate pull request',[['建议主题',p?.title||x?.name||'优化本周计划'],['贡献者',p?.author,['Rational','Dreamer','FutureMe','Minimalist','DevilAdvocate','PastMe','Custom']],['要求或修改意见','','area']],'Fork & generate PR',async(title,author,note)=>{
- let sourceForm=form,dest=r,base=r.plan,prev=p?.changes.at(-1).text||base,version=saved
+ let sourceForm=dlg.querySelector("form"),dest=r,base=r.plan,prev=p?.changes.at(-1).text||base,version=saved
  let result=await ask('以 '+author+' 视角，针对 '+required(title)+' 修改 TODO.md，仅返回完整新计划，保留无关项。要求：'+note,info+'\n原稿：'+prev,(prev.includes('登录功能 8 小时')?'复习高数 12 小时，保留 1 小时机动时间。':prev)+'\n- '+title+'：本周预留 2 小时完成一次尝试，周日复盘。'+note)
  if(r!==dest||version!==saved||!dlg.open||!sourceForm.isConnected)throw Error('仓库已更改或窗口已关闭，请重新生成')
  let pr=p||{id:uid(),title,author,base,issue:x?.id,status:'Open',changes:[],source:state.provider}
