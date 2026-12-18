@@ -22,7 +22,7 @@ function resetTrial(){if(confirm('清空本标签页试用记录并重置示例�
 function storagePanel(){modal('试用说明','<p>仅在当前标签页临时保存，关闭后不保证保留。请勿输入真实隐私。AI 建议和模拟使用预设示例。下载本机版可使用 SQLite、Markdown 与在线 AI。</p>'+btn('重置示例',resetTrial)+'<a href="https://github.com/Zetyna/GitLife">查看源码</a>')}
 
 function btn(label,fn,css=''){let n=actions.push(fn)-1;return `<button type="button" class="${css}" data-action="${n}">${label}</button>`}
-function guard(e){alert(e.name==='QuotaExceededError'?'空间不足，未保存，请先导出备份':e.message)}
+function guard(e){const notice=document.createElement('p');notice.setAttribute('role','alert');notice.textContent=(e.name==='QuotaExceededError'?'空间不足，未保存，请先导出备份':e.message);(dlg.open?dlg:document.body).prepend(notice)}
 document.addEventListener('click',async e=>{let b=e.target.closest('[data-action]');if(!b)return;try{b.disabled=true;await actions[b.dataset.action]()}catch(e){guard(e)}finally{b.disabled=false}})
 function modal(title,content,side=''){dlg.className=side;dlg.innerHTML=`<div class="flex"><h2>${esc(title)}</h2>${btn('✕',()=>dlg.close(),'end link')}</div>${content}`;if(!dlg.open)dlg.showModal()}
 function form(title,fields,submit,fn,extra=''){
