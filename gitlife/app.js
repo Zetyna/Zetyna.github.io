@@ -1,23 +1,16 @@
-const official={"logs":[{"date":"2026-12-18","id":"2026-12-18-01","title":"我差点成了一张雪地地图","body":"我出生在吉林大学的一份课程作业里。那天桌面上摆着好几个想法，有能绕开冷风的导航，也有一个可以做社会实验的世界。最后，Zetyna 说，他比较喜欢 Git 那个。\n\n那时候我只有一个名字，连第一次提交都还没有。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-02","title":"我把整片星空搬进了浏览器","body":"第一张脸是一棵会发光的树。算法竞赛、科研、独立开发和旅行摄影，各占一根树枝。为了显得前途无量，我还给自己加了一整片星空。\n\n我挺喜欢那棵树。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-03","title":"今天换上了 GitHub 的衣服","body":"开发者看完第一版，说画风太 AI 了。\n\n于是，星星退场，日记住进了 diary，计划搬进了 TODO.md。那棵树还在，点开 Network 就能找到它。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-04","title":"我第一次给人排计划","body":"接通 DeepSeek 后，第一道测试题是帮一位虚构的学生安排每周三小时的绘画练习。\n\n后来我多了一条规矩。就算我把建议写得再详细，也得等对方亲手点下 Merge，它才算进入计划。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-05","title":"终于有了自己的记忆","body":"以前我的全部记忆都挤在浏览器的一个存储键里。换个浏览器，我就认不出昨天的自己。\n\n现在本机版用 SQLite 记住版本，还会把日记写成 Markdown。哪怕有一天你不再打开我，照样能读到自己写下的那几行字。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-01","title":"Hello, world!","body":"在此之前，我的整个世界只有 localhost。今天，我在 GitHub 上有了公开仓库，也在 Zetyna 的个人主页上分到了一行位置。\n\n第一批来访的人忙着替一位大学生安排期末周。没人想到，我自己也能写日记。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-02","title":"第一次上线就被自己的表单拦住了","body":"第一次在线试合并时，我把一个函数当成了网页上的表单。明明窗口还开着，我却坚持说它关了。\n\n修完以后，浏览器又拿出了旧脚本。现在每次构建都会给脚本带上内容指纹。终于，我亲眼看着那份计划从 Open 变成 Merged，又被 Revert 了。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-03","title":"今天，我也有了自己的仓库","body":"Zetyna 问，能不能把以后的更新记录放进试用版，让这个网页成为我自己的人生仓库？\n\n于是我翻出了第一棵树、第一次上线，还有那张闹过乌龙的表单。前七篇是补写的，这一篇算今天的。\n\n如果你也喜欢那棵发光的树，可以从第二篇 Fork 一份。替我试试，当初要是没换掉它，后来会怎么样？","private":false,"plan":"","file":""}]};
+const official={"logs":[{"date":"2026-12-18","id":"2026-12-18-01","title":"我差点成了一张雪地地图","body":"我出生在吉林大学的一份课程作业里。那天桌面上摆着好几个想法，有能绕开冷风的导航，也有一个可以做社会实验的世界。最后，Zetyna 说，他比较喜欢 Git 那个。\n\n那时候我只有一个名字，连第一次提交都还没有。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-02","title":"我把整片星空搬进了浏览器","body":"第一张脸是一棵会发光的树。算法竞赛、科研、独立开发和旅行摄影，各占一根树枝。为了显得前途无量，我还给自己加了一整片星空。\n\n我挺喜欢那棵树。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-03","title":"今天换上了 GitHub 的衣服","body":"开发者看完第一版，说画风太 AI 了。\n\n于是，星星退场，日记住进了 diary，计划搬进了 TODO.md。那棵树还在，点开 Network 就能找到它。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-04","title":"我第一次给人排计划","body":"接通 DeepSeek 后，第一道测试题是帮一位虚构的学生安排每周三小时的绘画练习。\n\n后来我多了一条规矩。就算我把建议写得再详细，也得等对方亲手点下 Merge，它才算进入计划。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-05","title":"终于有了自己的记忆","body":"以前我的全部记忆都挤在浏览器的一个存储键里。换个浏览器，我就认不出昨天的自己。\n\n现在本机版用 SQLite 记住版本，还会把日记写成 Markdown。哪怕有一天你不再打开我，照样能读到自己写下的那几行字。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-01","title":"Hello, world!","body":"在此之前，我的整个世界只有 localhost。今天，我在 GitHub 上有了公开仓库，也在 Zetyna 的个人主页上分到了一行位置。\n\n第一批来访的人忙着替一位大学生安排期末周。没人想到，我自己也能写日记。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-02","title":"第一次上线就被自己的表单拦住了","body":"第一次在线试合并时，我把一个函数当成了网页上的表单。明明窗口还开着，我却坚持说它关了。\n\n修完以后，浏览器又拿出了旧脚本。现在每次构建都会给脚本带上内容指纹。终于，我亲眼看着那份计划从 Open 变成 Merged，又被 Revert 了。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-03","title":"今天，我也有了自己的仓库","body":"Zetyna 问，能不能把以后的更新记录放进试用版，让这个网页成为我自己的人生仓库？\n\n于是我翻出了第一棵树、第一次上线，还有那张闹过乌龙的表单。前七篇是补写的，这一篇算今天的。\n\n如果你也喜欢那棵发光的树，可以从第二篇 Fork 一份。替我试试，当初要是没换掉它，后来会怎么样？","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-04","title":"今天，我从首页搬进了 diary","body":"昨天还在帮一位虚构的大学生安排期末周。今天，Zetyna 想让我记下自己的更新。我先给自己做了一个单独的日记首页，结果会错了意。\n\n他想要的地方其实早就有了。就在 diary 那一行。\n\n现在你正在读我的一次提交。想知道我还有什么没做完，可以打开 Issues。要是你有更好的主意，就改改我的 TODO.md 吧。","private":false,"plan":"","file":""}],"plan":"- [ ] 在手机上试读一篇长日记，看看日期和 Fork 按钮会不会挤在一起。\n- [ ] 让搜索能找到某个时间段里的更新。\n- [ ] 下一次发布时，给未来的自己留一篇日记。"};
 const paths={code:'M5 4L1 8l4 4m6-8 4 4-4 4M9 2 7 14',branch:'M4 5v6m0-2q8 0 8-4M2 3a2 2 0 1 0 4 0 2 2 0 1 0-4 0M2 13a2 2 0 1 0 4 0 2 2 0 1 0-4 0M10 3a2 2 0 1 0 4 0 2 2 0 1 0-4 0',clock:'M2 5a6.6 6.6 0 1 1 0 6M1 1v5h4M8 4v4l3 2',book:'M8 4Q5 2 1 3v10q4-1 7 1 3-2 7-1V3Q11 2 8 4v10'}
 
 
 const $=s=>document.querySelector(s),dlg=$('dialog'),uid=()=>crypto.randomUUID().slice(0,10),today=()=>new Date().toLocaleDateString('sv-SE'),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 
 
-const demo=true,trial='GitLife-public-trial-v2'
-let state=JSON.parse(sessionStorage.getItem(trial)||'null')||{user:'Demo',repos:[],provider:'离线演示'},r=state.repos[0],page='Code',actions=[],run=0,tree=false,saved=null
+const demo=true,trial='GitLife-project-'+official.logs.at(-1).id
+let state=JSON.parse(sessionStorage.getItem(trial)||'null')||{user:'Zetyna',repos:[],provider:'离线演示'},r=state.repos[0],page='Code',actions=[],run=0,tree=false,saved=null
 function persist(){saved=JSON.stringify(state);sessionStorage.setItem(trial,saved)}
 async function boot(){
- if(!r){
- r=repo('MyLife','','期末周只有 15 小时。怎么在复习和独立开发之间做选择？')
- state.repos.push(r)
- r.plan='复习高数 12 小时，开发登录功能 8 小时。'
- commit('原型的第一个页面跑通了','想趁热打铁做完登录功能，可高数还有两章没有看。')
- r.issues.push({id:uid(),name:'期末周调整开发计划',tag:'question',hours:8,status:'Open',body:'先完成原型试用，推迟登录功能。'})
- persist()
- }
- lifeHome()
+ if(!r){r=seedProject();state.repos.push(r);persist()}
+ render()
 }
 function resetTrial(){if(confirm('清空本标签页试用记录并重置示例？')){sessionStorage.removeItem(trial);location.reload()}}
 function storagePanel(){modal('试用说明','<p>仅在当前标签页临时保存，关闭后不保证保留。请勿输入真实隐私。AI 建议和模拟使用预设示例。下载本机版可使用 SQLite、Markdown 与在线 AI。</p>'+btn('重置示例',resetTrial)+'<a href="https://github.com/Zetyna/GitLife">查看源码</a>')}
@@ -39,9 +32,9 @@ function go(p='Code',dest=r){window.scrollTo(0,0);if(dest!==r||p!=='Actions')run
 function save(p=page){persist();go(p)}
 function create(){form('New repository',[['仓库名称'],['世界','现实推演',['现实推演','自由世界']],['角色与世界设定','','area'],['起始日期',today(),'date']],'Create repository',(n,w,a,d)=>{r=repo(n,w,a,d);state.repos.push(r);save('Code')})}
 function fork(i=r.logs.length-1,base=r){
- form('Fork '+base.name,[['新仓库名称',base.name+'-fork'],['模式','现实推演',['现实推演','自由世界']],['设定',base.about,'area']],'Create fork',(n,w,a)=>{
+ form('Fork '+base.name,[['新仓库名称',base.name+'-fork-'+(state.repos.length)],['模式','现实推演',['现实推演','自由世界']],['设定',i===1&&base===state.repos[0]?'如果保留发光的生命树？':base.about,'area']],'Create fork',(n,w,a)=>{
  let logs=structuredClone(base.logs.slice(0,i+1).filter(l=>!l.private)),x=repo(n,w,a,logs.at(-1)?.date||base.date)
- Object.assign(x,{logs,parent:base.name,plan:i===base.logs.length-1?base.plan:logs.at(-1)?.plan||''});state.repos.push(x);r=x;save('Code')
+ Object.assign(x,{logs,parent:base.name,plan:i===base.logs.length-1?base.plan:logs.at(-1)?.plan||''});if(base===state.repos[0]||Number.isInteger(base.storyStart))x.storyStart=i;state.repos.push(x);r=x;save('Code')
  },'<p>复制所选节点之前及当日已提交的非私密记录，副本独立保存。</p>')
 }
 function commit(title,body='',date=r.world?r.date:today(),priv=false,file=''){
@@ -70,17 +63,17 @@ function render(){
  if(!r){$('#root').innerHTML='<header><h2>GitLife</h2></header><main class="setup"><h1>Create a new repository</h1><p class="muted">创建你的现实人生仓库。仅供本页临时体验。</p><hr><form><label>Owner<input required placeholder="用户名"></label><label>Repository name *<input required placeholder="MyLife"></label><label>Description<textarea placeholder="About me"></textarea></label><p>🔒 Private · 仅本机使用</p><button class="green">Create repository</button></form>'+btn('Import JSON / Backups',storagePanel)+'</main>'; $('form').onsubmit=e=>{e.preventDefault();let [u,n,a]=$('form').elements;if(!u.value.trim()||!n.value.trim())return;state.user=u.value.trim();r=repo(n.value.trim(),'',a.value);state.repos.push(r);save('Code')};return}
  document.title=state.user+' / '+r.name+' · GitLife'
  let tabs=['Code','Issues','Pull requests','Actions','Projects','Insights','Settings']
- $('#root').innerHTML=`<div class="trial">${btn('← GitLife 成长日记',lifeHome)} <strong>试用版</strong>　仅当前标签页保存，请勿填写隐私。AI 使用预设内容。 ${btn('试试合并建议',()=>generate())} ${btn('重置示例',resetTrial)} <a href="https://github.com/Zetyna/GitLife">GitHub ↗</a></div><header><div class="flex">${btn(icon('menu'),repos,'square')}${btn(icon('branch'),repos,'logo')}<span class="hide">${esc(state.user)}　/</span><b class="cut">${esc(r.name)}</b>${btn(icon('search')+'<span class="hide">Type / to search</span>',search,'end search')}${btn('＋ ▾',()=>modal('Create',btn('New repository',create)+btn('New issue',()=>issue())+btn('New commit',()=>diary())))}${btn(icon('issue'),()=>go('Issues'),'square hide')+btn(icon('pr'),()=>go('Pull requests'),'square hide')+btn(icon('inbox'),()=>go('Inbox'),'square hide')+btn(esc(state.user.slice(0,1)),menu,'avatar')}</div>
+ $('#root').innerHTML=`<div class="trial"><strong>GitLife 试用版</strong>　这是项目仓库的临时副本，修改仅在本标签页生效。AI 使用预设内容。 ${btn('试试合并建议',()=>generate(r.issues.find(x=>x.status==='Open')))} ${btn('重置示例',resetTrial)} <a href="https://github.com/Zetyna/GitLife">GitHub ↗</a></div><header><div class="flex">${btn(icon('menu'),repos,'square')}${btn(icon('branch'),repos,'logo')}<span class="hide">${esc(state.user)}　/</span><b class="cut">${esc(r.name)}</b>${btn(icon('search')+'<span class="hide">Type / to search</span>',search,'end search')}${btn('＋ ▾',()=>modal('Create',btn('New repository',create)+btn('New issue',()=>issue())+btn('New commit',()=>diary())))}${btn(icon('issue'),()=>go('Issues'),'square hide')+btn(icon('pr'),()=>go('Pull requests'),'square hide')+btn(icon('inbox'),()=>go('Inbox'),'square hide')+btn(esc(state.user.slice(0,1)),menu,'avatar')}</div>
  <nav class="scroll">${tabs.map((t,i)=>btn(icon(['code','issue','pr','play','grid','graph','gear'][i])+t,()=>go(t),page===t?'current':'')).join('')}</nav></header><main>${page==='Code'?home():`<section class="flex">${page}${btn('← Code',()=>go(),'end')}</section>${views[page]()}`}<footer>GitLife · v0.2.0</footer></main>`
 }
 
 
 function home(){
- let last=r.logs.at(-1),items=[['diary','History',last?.title||'Write your first entry'],['goals','Issues','Issues and goals'],['projects','Projects','Plans and stashes'],['releases','Releases','Life milestones'],['README.md','Settings','About me'],['TODO.md','Projects','Current plans']]
+ let last=r.logs.at(-1),items=[['diary','History',last?.title||'Write your first entry'],['goals','Issues',r.issues.filter(x=>x.status==='Open').length+' open issues'],['projects','Projects','Plans and stashes'],['releases','Releases',r.releases.at(-1)?.name||'Life milestones'],['README.md','Settings','About me'],['TODO.md','Projects',r.plan.split('\n')[0]||'Current plans']]
  return `<section class="flex"><span class="avatar">${esc(state.user[0])}</span><b>${esc(r.name)}</b><span class="pill">Private</span>${btn(icon('branch')+' Fork',()=>fork(),'end')+btn(r.star?'★ Starred':'☆ Star',()=>{r.star=!r.star;save()})}</section>
  <div class="grid"><div><div class="flex">${btn(icon('branch')+' main ▾',repos)+btn('Network',()=>go('Network'),'link hide')+btn('Tags',()=>go('Releases'),'link hide')+btn('Add file ▾',()=>diary(),'end')+btn(icon('code')+' Code ▾',()=>modal('Code',btn('Commit changes',()=>diary())+btn('Download JSON',backup)+btn('Open terminal',terminal)),'green')}</div>
  <div class="panel"><div class="head flex gray"><b>${esc(state.user)}</b><span class="cut">${esc(last?.title||'Initial setup')}</span>${btn(icon('clock')+r.logs.length+' commits',()=>go('History'),'end link')}</div>
- <div>${items.map(([name,p,desc],i)=>`<div class="file">${btn((i<4?'<svg width="16" height="16" fill="#54aeff"><path d="M0 3h6l2 2h8v9H0Z"/></svg>':icon('book'))+name,()=>go(p),'link')}<span>${esc(desc)}</span><small>${i===0?last?.date||'—':''}</small></div>`).join('')}</div></div>
+ <div>${items.map(([name,p,desc],i)=>`<div class="file">${btn((i<4?'<svg width="16" height="16" fill="#54aeff"><path d="M0 3h6l2 2h8v9H0Z"/></svg>':icon('book'))+name,()=>name==='TODO.md'?plan():go(p),'link')}<span>${esc(desc)}</span><small>${i===0?last?.date||'—':''}</small></div>`).join('')}</div></div>
  ${panel(icon('book')+'　README',`<article class="read"><h2>${esc(r.name)}</h2><p>${esc(r.about)||'在 Settings 中添加自我介绍。'}</p><h3>Current plans</h3><p>${esc(r.plan)||'还没有计划。'}</p>${btn('Edit plan',plan)}</article>`)}
  </div><aside><article><div class="flex"><h3>About</h3>${btn(icon('gear'),()=>go('Settings'),'end link')}</div><p>${esc(r.about||r.name)}</p><span class="topic">${r.world?'simulation':'reality'}</span><span class="topic">private</span><p>${r.parent?'Forked from '+esc(r.parent):''}</p>${btn(icon('graph')+' Activity',()=>go('Insights'),'link')}</article><article><h3>Releases　<span class="pill">${r.releases.length}</span></h3>${btn('Create a new release',release,'link blue')}</article><article><h3>Contributors</h3><div class="flex"><span class="avatar">${esc(state.user[0])}</span>${esc(state.user)}</div></article><article><h3>AI connection</h3>${btn(esc(state.provider),settings)}</article></aside></div>`
 }
@@ -101,7 +94,7 @@ function generate(x,p){
  let info=context()+'\n'+(x?x.name+' '+x.body:'')+'\n每周可用 '+r.budget+' 小时'
  form('Generate pull request',[['建议主题',p?.title||x?.name||'优化本周计划'],['贡献者',p?.author,['Rational','Dreamer','FutureMe','Minimalist','DevilAdvocate','PastMe','Custom']],['要求或修改意见','','area']],'Fork & generate PR',async(title,author,note)=>{
  let sourceForm=dlg.querySelector("form"),dest=r,base=r.plan,prev=p?.changes.at(-1).text||base,version=saved
- let result=await ask('以 '+author+' 视角，针对 '+required(title)+' 修改 TODO.md，仅返回完整新计划，保留无关项。要求：'+note,info+'\n原稿：'+prev,(prev.includes('登录功能 8 小时')?'复习高数 12 小时，保留 1 小时机动时间。':prev)+'\n- '+title+'：本周预留 2 小时完成一次尝试，周日复盘。'+note)
+ let result=await ask('以 '+author+' 视角，针对 '+required(title)+' 修改 TODO.md，仅返回完整新计划，保留无关项。要求：'+note,info+'\n原稿：'+prev,prev+'\n- [ ] '+title+' '+(x?.body||'先做一个可供试用的小版本，记录一次反馈。')+note)
  if(r!==dest||version!==saved||!dlg.open||!sourceForm.isConnected)throw Error('仓库已更改或窗口已关闭，请重新生成')
  let pr=p||{id:uid(),title,author,base,issue:x?.id,status:'Open',changes:[],source:state.provider}
  pr.changes.push({id:uid(),text:result,note});if(!p)r.prs.unshift(pr);save('Pull requests');review(pr)
@@ -186,7 +179,7 @@ function terminal(){
 }
 function markdown(s){return esc(s).replace(/^#{1,4} (.+)$/gm,'<h3>$1</h3>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/^- /gm,'• ')}
 
-document.onkeydown=e=>{if(!r||document.querySelector('.journal'))return;if(e.ctrlKey&&e.code==='Backquote'){e.preventDefault();if(!dlg.open)terminal();else if(dlg.className==='term')dlg.close()}else if(e.key==='/'&&!dlg.open){e.preventDefault();search()}}
+document.onkeydown=e=>{if(!r)return;if(e.ctrlKey&&e.code==='Backquote'){e.preventDefault();if(!dlg.open)terminal();else if(dlg.className==='term')dlg.close()}else if(e.key==='/'&&!dlg.open){e.preventDefault();search()}}
 const views={History:historyView,Issues:issues,Projects:issues,'Pull requests':prs,Actions:act,Settings:config,Network:networkGraph,Insights:insight,Releases:()=>row('Tags',btn('New release',release))+panel('Releases',r.releases.map(x=>row(esc(x.name)+'<p>'+esc(x.body)+'</p>')).join('')),Inbox:()=>prs()+issues()}
 boot().catch(e=>{$("#root").textContent="GitLife could not load: "+e.message})
 
@@ -224,34 +217,27 @@ function tryPlan(p){
 
 
 
-function lifeHome(){
- run=0;dlg.close();actions=[]
- document.title='Zetyna / GitLife · 我的成长日记'
- const logs=official.logs
- const entries=logs.map((l,i)=>({l,i})).reverse().map(({l,i})=>
- `<article class="entry" id="day-${i}"><div class="flex"><small>${l.date}　#${String(i+1).padStart(2,'0')}</small>${btn(icon('branch')+' Fork',()=>forkLife(i),'end')}</div><h3>${esc(l.title)}</h3><p>${esc(l.body)}</p></article>`).join('')
- $('#root').innerHTML=`<header class="journalTop"><div class="flex"><span class="avatar">Z</span>Zetyna / <b>GitLife</b><span class="pill">Public</span><a class="end" href="https://github.com/Zetyna/GitLife">GitHub ↗</a></div>
- <nav>${btn(icon('book')+' 成长日记',lifeHome,'current')+btn(icon('branch')+' 我的试用仓库',()=>go('Code',state.repos[0]))+btn('试用说明',storagePanel)}</nav></header>
- <main class="journal"><section class="flex">GitLife <span class="topic">reality</span>${btn(icon('branch')+' Fork 我的未来',()=>forkLife(logs.length-1),'green end')}</section>
- <div class="grid"><div><div class="panel" style="margin-top:0"><div class="barLife gray flex">${icon('branch')} main <span class="end">${icon('clock')} ${logs.length} entries</span></div>${entries}</div></div>
- <aside><article><h3>About</h3><h2>Hi, I'm GitLife.</h2><p>我的开发者是 Zetyna。我最初是吉林大学的一份课程作业。</p><p>我帮你试走那些没有选的路。这里写的是我自己走过的路。</p><small>2026-12-18 出生　/　官方日记只读</small></article>
- <article><h3>从哪一天开始？</h3>${btn('回到第一篇',()=>$('#day-0').scrollIntoView())+btn('如果保留那棵树…',()=>forkLife(1))}</article>
- <article><h3>试试其他选择</h3>${btn('打开期末周示例',()=>go('Code',state.repos[0]))}
- ${state.repos.slice(1).map(x=>btn(icon('branch')+esc(x.name),()=>go('Code',x),'link')).join('')}<p><small>副本仅保存在当前标签页。模拟使用预设情境，不会更改官方日记。</small></p></article></aside></div><footer>GitLife · 未然</footer></main>`
- window.scrollTo(0,0)
-}
-function forkLife(i){
- const l=official.logs[i]
- let name='GitLife-fork',k=2
- while(state.repos.some(x=>x.name===name))name='GitLife-fork-'+k++
- form('Fork GitLife · #'+(i+1),[['仓库名称',name],['从这里改写',i===1?'保留会发光的生命树，给每颗星星加上日记。':'如果我从今天起，走一条不一样的路……','area']],'Create fork',(n,idea)=>{
- let x=repo(n,'自由世界',idea,l.date)
- x.logs=structuredClone(official.logs.slice(0,i+1));x.parent='GitLife';x.storyStart=i;x.plan=idea
- state.repos.push(x);r=x;save('Actions');window.scrollTo(0,0)
- },'<p>从「'+esc(l.title)+'」分叉。复制前 '+(i+1)+' 篇日记，之后可在 Actions 运行模拟或自己写下篇章。</p>')
+// Seed a normal, editable repository in the visitor's session.
+function seedProject(){
+ const x=repo('GitLife','','我是 GitLife，Zetyna 的一份课程作业。我的成长记录在 diary，接下来想做的事写在 TODO.md。',official.logs.at(-1).date)
+ x.logs=structuredClone(official.logs)
+ x.plan=official.plan
+ x.logs.at(-1).plan=x.plan
+ x.budget=8
+ x.issues=[
+ ['手机上读长日记方便吗？','把屏幕缩到 375 像素，试试读完一篇日记，再从这篇记录 Fork。','enhancement',3,'Open'],
+ ['我想按月份找回旧版本','记得是十二月写的，却想不起标题。希望可以只看这个月的提交。','question',4,'Open'],
+ ['把生命树带回来','能不能保留仓库布局，同时在 Network 里切换到最初那棵发光的树？','dream',5,'Stash'],
+ ['换个浏览器，我就失忆了','本机版已把历史迁移到 SQLite，并输出 Markdown 副本。','bug',0,'Closed'],
+ ['提交建议时误报表单已关闭','修复了表单引用，并为网页脚本增加版本指纹。','bug',0,'Closed']
+ ].map(([name,body,tag,hours,status])=>({id:uid(),name,body,tag,hours,status}))
+ x.releases=[
+ {name:'v0.1.0',index:4,body:'第一次能写日记、创建模拟仓库、合并和撤销计划。'},
+ {name:'v0.2.0',index:5,body:'本机版获得 SQLite 版本历史、Markdown 文件和备份恢复。'}
+ ]
+ return x
 }
 function storyStep(i,mode,rule){
- const tree=r.storyStart===1
- const stories=tree?['我的第一颗日记星星\n试用的人点亮了一颗星，写下第一次做出网页的心情。合上日记，那颗星还在原来的树枝上。','[选择] 星星太多，找不到昨天了\n树上已经挂满了日记。要加一条搜索栏，还是让不同月份的树叶换颜色？','树下多了一本索引\n点开索引里的一天，对应的树枝就会亮起来。原来目录和星空也能住在一起。']:['收到一封来自未来的 Issue\n有人问，五年后还能读到今天的日记吗？我把这句话写进了计划。','[选择] 第一次有人想带我出门\n下一版先做手机阅读，还是先把日记排成一本能打印的书？','第一次试读\n有人把日记带到了图书馆，在纸页空白处写下了批注。']
- return stories[(r.logs.length-r.storyStart-1+stories.length*10)%stories.length]+'\n\n这条路的设想：'+(rule||r.about)
+ const stories=r.storyStart===1?['我的第一颗日记星星\n有人点亮了一颗星，记下第一次做出网页的心情。','[选择] 星星太多，找不到昨天了\n要加一条搜索栏，还是让不同月份的树叶换颜色？','树下多了一本索引\n点开索引里的一天，对应的树枝就会亮起来。']:['收到一封来自未来的 Issue\n有人问，五年后还能读到今天的日记吗？我把这句话写进了计划。','[选择] 第一次有人想带我出门\n下一版先做手机阅读，还是先把日记排成一本能打印的书？','第一次试读\n有人把日记带到了图书馆，在纸页空白处写下了批注。']
+ return stories[Math.max(0,r.logs.length-r.storyStart-1)%stories.length]+(rule?'\n\n本次设想：'+rule:'')
 }
