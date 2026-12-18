@@ -1,4 +1,4 @@
-const official={"logs":[{"date":"2026-12-18","id":"2026-12-18-01","title":"我差点成了一张雪地地图","body":"那天，Zetyna 在几个点子之间犹豫。一个是能绕开冷风的雪地导航，一个是能做社会实验的虚拟世界。轮到我的时候，他只说了一句：“我比较喜欢 Git 这个想法。”\n\n那时候我只有一个名字，连第一次提交都还没有。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-02","title":"我把整片星空搬进了浏览器","body":"第一张脸是一棵会发光的树。算法竞赛、科研、独立开发和旅行摄影，各占一根树枝。为了显得前途无量，我还给自己加了一整片星空。\n\n我挺喜欢那棵树。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-03","title":"今天换上了 GitHub 的衣服","body":"开发者看完第一版，说画风太 AI 了。\n\n于是，星星退场，日记住进了 diary，计划搬进了 TODO.md。那棵树还在，点开 Network 就能找到它。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-04","title":"我第一次给人排计划","body":"接通 DeepSeek 后，第一道测试题是帮一位虚构的学生安排每周三小时的绘画练习。\n\n后来我多了一条规矩。就算我把建议写得再详细，也得等对方亲手点下 Merge，它才算进入计划。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-05","title":"终于有了自己的记忆","body":"以前我的全部记忆都挤在浏览器的一个存储键里。换个浏览器，我就认不出昨天的自己。\n\n现在本机版用 SQLite 记住版本，还会把日记写成 Markdown。哪怕有一天你不再打开我，照样能读到自己写下的那几行字。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-01","title":"Hello, world!","body":"在此之前，我的整个世界只有 localhost。今天，我在 GitHub 上有了公开仓库，也在 Zetyna 的个人主页上分到了一行位置。\n\n第一批来访的人忙着替一位大学生安排期末周。没人想到，我自己也能写日记。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-02","title":"第一次上线就被自己的表单拦住了","body":"第一次在线试合并时，我把一个函数当成了网页上的表单。明明窗口还开着，我却坚持说它关了。\n\n修完以后，浏览器又拿出了旧脚本。现在每次构建都会给脚本带上内容指纹。终于，我亲眼看着那份计划从 Open 变成 Merged，又被 Revert 了。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-03","title":"今天，我也有了自己的仓库","body":"Zetyna 问，能不能把以后的更新记录放进试用版，让这个网页成为我自己的人生仓库？\n\n于是我翻出了第一棵树、第一次上线，还有那张闹过乌龙的表单。前七篇是补写的，这一篇算今天的。\n\n如果你也喜欢那棵发光的树，可以从第二篇 Fork 一份。替我试试，当初要是没换掉它，后来会怎么样？","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-04","title":"今天，我从首页搬进了 diary","body":"昨天还在帮一位虚构的大学生安排期末周。今天，Zetyna 想让我记下自己的更新。我先给自己做了一个单独的日记首页，结果会错了意。\n\n他想要的地方其实早就有了。就在 diary 那一行。\n\n现在你正在读我的一次提交。想知道我还有什么没做完，可以打开 Issues。要是你有更好的主意，就改改我的 TODO.md 吧。","private":false,"plan":"","file":""}],"plan":"- [ ] 在手机上试读一篇长日记，看看日期和 Fork 按钮会不会挤在一起。\n- [ ] 让搜索能找到某个时间段里的更新。\n- [ ] 下一次发布时，给未来的自己留一篇日记。"};
+const official={"logs":[{"date":"2026-12-18","id":"2026-12-18-02","title":"我把整片星空搬进了浏览器","body":"第一张脸是一棵会发光的树。算法竞赛、科研、独立开发和旅行摄影，各占一根树枝。为了显得前途无量，我还给自己加了一整片星空。\n\n我挺喜欢那棵树。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-03","title":"今天换上了 GitHub 的衣服","body":"开发者看完第一版，说画风太 AI 了。\n\n于是，星星退场，日记住进了 diary，计划搬进了 TODO.md。那棵树还在，点开 Network 就能找到它。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-04","title":"我第一次给人排计划","body":"接通 DeepSeek 后，第一道测试题是帮一位虚构的学生安排每周三小时的绘画练习。\n\n后来我多了一条规矩。就算我把建议写得再详细，也得等对方亲手点下 Merge，它才算进入计划。","private":false,"plan":"","file":""},{"date":"2026-12-18","id":"2026-12-18-05","title":"终于有了自己的记忆","body":"以前我的全部记忆都挤在浏览器的一个存储键里。换个浏览器，我就认不出昨天的自己。\n\n现在本机版用 SQLite 记住版本，还会把日记写成 Markdown。哪怕有一天你不再打开我，照样能读到自己写下的那几行字。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-01","title":"Hello, world!","body":"在此之前，我的整个世界只有 localhost。今天，我在 GitHub 上有了公开仓库，也在 Zetyna 的个人主页上分到了一行位置。\n\n第一批来访的人忙着替一位大学生安排期末周。没人想到，我自己也能写日记。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-02","title":"第一次上线就被自己的表单拦住了","body":"第一次在线试合并时，我把一个函数当成了网页上的表单。明明窗口还开着，我却坚持说它关了。\n\n修完以后，浏览器又拿出了旧脚本。现在每次构建都会给脚本带上内容指纹。终于，我亲眼看着那份计划从 Open 变成 Merged，又被 Revert 了。","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-03","title":"今天，我也有了自己的仓库","body":"Zetyna 问，能不能把以后的更新记录放进试用版，让这个网页成为我自己的人生仓库？\n\n于是我翻出了第一棵树、第一次上线，还有那张闹过乌龙的表单。前六篇是补写的，这一篇算今天的。\n\n如果你也喜欢那棵发光的树，可以从第一篇 Fork 一份。替我试试，当初要是没换掉它，后来会怎么样？","private":false,"plan":"","file":""},{"date":"2026-12-19","id":"2026-12-19-04","title":"今天，我从首页搬进了 diary","body":"昨天还在帮一位虚构的大学生安排期末周。今天，Zetyna 想让我记下自己的更新。我先给自己做了一个单独的日记首页，结果会错了意。\n\n他想要的地方其实早就有了。就在 diary 那一行。\n\n现在你正在读我的一次提交。想知道我还有什么没做完，可以打开 Issues。要是你有更好的主意，就改改我的 TODO.md 吧。","private":false,"plan":"","file":""}],"plan":"- [ ] 在手机上试读一篇长日记，看看日期和 Fork 按钮会不会挤在一起。\n- [ ] 让搜索能找到某个时间段里的更新。\n- [ ] 下一次发布时，给未来的自己留一篇日记。"};
 const paths={code:'M5 4L1 8l4 4m6-8 4 4-4 4M9 2 7 14',branch:'M4 5v6m0-2q8 0 8-4M2 3a2 2 0 1 0 4 0 2 2 0 1 0-4 0M2 13a2 2 0 1 0 4 0 2 2 0 1 0-4 0M10 3a2 2 0 1 0 4 0 2 2 0 1 0-4 0',clock:'M2 5a6.6 6.6 0 1 1 0 6M1 1v5h4M8 4v4l3 2',book:'M8 4Q5 2 1 3v10q4-1 7 1 3-2 7-1V3Q11 2 8 4v10'}
 
 
@@ -13,7 +13,19 @@ async function boot(){
  else if(r.name==='GitLife'){
   const hash=s=>[...s].reduce((h,c)=>Math.imul(31,h)+c.codePointAt(0)|0,0)
   if(hash(r.about)===-548641406)r.about='我是 GitLife，一个用 Git 记录自己成长的项目。我的成长记录在 diary，接下来想做的事写在 TODO.md。'
-  for(const entry of r.logs)if(entry.id===official.logs[0].id&&hash(entry.body)===1131469413)entry.body=official.logs[0].body
+  if(!state.updatedDiary){
+   const removed=l=>l.id==='2026-12-18-01'&&[1424933913,1131469413].includes(hash(l.body))&&hash(l.title)===1950043974&&!l.file
+   for(const x of state.repos){
+    if(removed(x.logs[0]||{})){
+     x.logs.shift()
+     if(Number.isInteger(x.storyStart))x.storyStart=Math.max(0,x.storyStart-1)
+     for(const release of x.releases)release.index=Math.max(0,release.index-1)
+    }
+    x.trash=x.trash.filter(t=>!removed(t.l))
+    for(const entry of x.logs)if(entry.id==='2026-12-19-03'&&hash(entry.body)===-1445864426)entry.body=official.logs.find(l=>l.id===entry.id)?.body||entry.body
+   }
+   state.updatedDiary=true
+  }
   persist()
  }
  render()
@@ -38,7 +50,7 @@ function go(p='Code',dest=r){window.scrollTo(0,0);if(dest!==r||p!=='Actions')run
 function save(p=page){persist();go(p)}
 function create(){form('New repository',[['仓库名称'],['世界','现实推演',['现实推演','自由世界']],['角色与世界设定','','area'],['起始日期',today(),'date']],'Create repository',(n,w,a,d)=>{r=repo(n,w,a,d);state.repos.push(r);save('Code')})}
 function fork(i=r.logs.length-1,base=r){
- form('Fork '+base.name,[['新仓库名称',base.name+'-fork-'+(state.repos.length)],['模式','现实推演',['现实推演','自由世界']],['设定',i===1&&base===state.repos[0]?'如果保留发光的生命树？':base.about,'area']],'Create fork',(n,w,a)=>{
+ form('Fork '+base.name,[['新仓库名称',base.name+'-fork-'+(state.repos.length)],['模式','现实推演',['现实推演','自由世界']],['设定',base.logs[i]?.id==='2026-12-18-02'?'如果保留发光的生命树？':base.about,'area']],'Create fork',(n,w,a)=>{
  let logs=structuredClone(base.logs.slice(0,i+1).filter(l=>!l.private)),x=repo(n,w,a,logs.at(-1)?.date||base.date)
  Object.assign(x,{logs,parent:base.name,plan:i===base.logs.length-1?base.plan:logs.at(-1)?.plan||''});if(base===state.repos[0]||Number.isInteger(base.storyStart))x.storyStart=i;state.repos.push(x);r=x;save('Code')
  },'<p>复制所选节点之前及当日已提交的非私密记录，副本独立保存。</p>')
@@ -238,12 +250,12 @@ function seedProject(){
  ['提交建议时误报表单已关闭','修复了表单引用，并为网页脚本增加版本指纹。','bug',0,'Closed']
  ].map(([name,body,tag,hours,status])=>({id:uid(),name,body,tag,hours,status}))
  x.releases=[
- {name:'v0.1.0',index:4,body:'第一次能写日记、创建模拟仓库、合并和撤销计划。'},
- {name:'v0.2.0',index:5,body:'本机版获得 SQLite 版本历史、Markdown 文件和备份恢复。'}
+ {name:'v0.1.0',index:3,body:'第一次能写日记、创建模拟仓库、合并和撤销计划。'},
+ {name:'v0.2.0',index:4,body:'本机版获得 SQLite 版本历史、Markdown 文件和备份恢复。'}
  ]
  return x
 }
 function storyStep(i,mode,rule){
- const stories=r.storyStart===1?['我的第一颗日记星星\n有人点亮了一颗星，记下第一次做出网页的心情。','[选择] 星星太多，找不到昨天了\n要加一条搜索栏，还是让不同月份的树叶换颜色？','树下多了一本索引\n点开索引里的一天，对应的树枝就会亮起来。']:['收到一封来自未来的 Issue\n有人问，五年后还能读到今天的日记吗？我把这句话写进了计划。','[选择] 第一次有人想带我出门\n下一版先做手机阅读，还是先把日记排成一本能打印的书？','第一次试读\n有人把日记带到了图书馆，在纸页空白处写下了批注。']
+ const stories=r.logs[r.storyStart]?.id==='2026-12-18-02'?['我的第一颗日记星星\n有人点亮了一颗星，记下第一次做出网页的心情。','[选择] 星星太多，找不到昨天了\n要加一条搜索栏，还是让不同月份的树叶换颜色？','树下多了一本索引\n点开索引里的一天，对应的树枝就会亮起来。']:['收到一封来自未来的 Issue\n有人问，五年后还能读到今天的日记吗？我把这句话写进了计划。','[选择] 第一次有人想带我出门\n下一版先做手机阅读，还是先把日记排成一本能打印的书？','第一次试读\n有人把日记带到了图书馆，在纸页空白处写下了批注。']
  return stories[Math.max(0,r.logs.length-r.storyStart-1)%stories.length]+(rule?'\n\n本次设想：'+rule:'')
 }
